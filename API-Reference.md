@@ -5,8 +5,8 @@
 
 ### POST: Login & generate token
 Body Params:
-- Username: String
-- Password: String
+- Username - String
+- Password - String
 
 ## /logout/
 
