@@ -1,3 +1,3 @@
 Welcome to the TheKnow-API wiki!
 
-[API Reference](API Reference)
+[API Ref](API Reference)
