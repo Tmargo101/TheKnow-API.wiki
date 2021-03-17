@@ -4,6 +4,7 @@
 ## /login/
 
 ### POST: Login & generate token
+Body Params:
 - Username
 - Password
 
