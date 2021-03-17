@@ -4,7 +4,7 @@
 ## /login/
 
 ### POST: Login & generate token
-_Body:
+Body:
 - Username: String
 - Password: String
 
