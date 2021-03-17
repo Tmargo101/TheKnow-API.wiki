@@ -4,20 +4,20 @@
 ## /login/
 
 ### POST: Login & generate token
-_Body:_
+_Body:
 - Username: String
 - Password: String
 
 ## /logout/
 
 ### POST: Logout & invalidate token
-_Body:_
+Body:
 - Token / Username (?)
 
 ## /collections/
 
 ### GET: Get all a user's collections
-_Header:_
+Header:
 - Token: String
 
 ### POST: Create new collection
