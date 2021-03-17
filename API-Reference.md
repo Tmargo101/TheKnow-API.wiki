@@ -9,12 +9,12 @@
 
 ## /logout/
 
-POST: Logout & invalidate token
+**POST:** Logout & invalidate token
 - Token / Username (?)
 
 ## /collections/
 
-GET: Get all a user's collections
+#### GET: Get all a user's collections
 - Token
 
 POST: Create new collection
