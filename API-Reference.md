@@ -67,23 +67,34 @@ Body:
 - Place ID
 
 ### PUT: Update a place's information
+Header:
 - Token
+
+Body:
 - Collection ID (?)
 - Place ID
 
 ### DELETE: Delete a specific place
+Header:
 - Token
+
+Body:
 - Collection ID (?)
 - Place ID
 
 ## /collections/:id/users
 
 ### ​GET: Get all users in a collection
+Header:
 - Token
 
 ### POST: Add a user to a collection
+Header:
 - Token
+
+Body:
 - User ID
 
 ### DELETE: Remove a user from a collection
+Header:
 - Token
