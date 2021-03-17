@@ -14,7 +14,7 @@
 
 ## /collections/
 
-#### GET: Get all a user's collections
+### GET: Get all a user's collections
 - Token
 
 POST: Create new collection
