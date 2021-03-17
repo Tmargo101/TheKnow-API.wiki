@@ -3,7 +3,7 @@
 
 ## /login/
 
-*POST:* Login & generate token
+**POST:** Login & generate token
 - Username
 - Password
 
