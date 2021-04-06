@@ -26,6 +26,7 @@ Header:
 
 Body:
 - Collection Name
+- Owner (_id)
 
 ## /collections/:id
 
@@ -37,29 +38,40 @@ Body:
 - Collection ID
 
 ### PUT: Update a collection
+Header:
 - Token
+
+Body:
 - Collection ID
 - Collection Name
 
 ### DELETE: Delete a collection
+Header:
 - Token
+
+Body:
 - Collection ID
 
-## /collections/:id/places/
+## /places/
 
 ### GET: Get all places in a collection
+Header:
 - Token
+
+Body:
 - Collection ID
 
 ### POST: Add a place to a collection
-- Token
-- Collection ID
-- Place Name
-- Place Address
-- Place URL
-- Place Note
+Header:
+- Token: String
 
-## collections/:id/places/:id
+Body:
+- Collection ID:
+- Added by: User._id
+- Place Name: String
+- Place Note: String
+
+## /places/:id
 
 ### ​GET: Get a specific place from a collection
 - Token
@@ -79,10 +91,9 @@ Header:
 - Token
 
 Body:
-- Collection ID (?)
 - Place ID
 
-## /collections/:id/users
+## /collections/:id/members
 
 ### ​GET: Get all users in a collection
 Header:
@@ -98,3 +109,6 @@ Body:
 ### DELETE: Remove a user from a collection
 Header:
 - Token
+
+Body: 
+- User ID
