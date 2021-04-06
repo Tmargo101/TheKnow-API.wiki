@@ -14,6 +14,15 @@ Body:
 Body:
 - Token / Username (?)
 
+## /signup/
+
+### POST: Create new user Account
+Body:
+- Name
+- Email
+- Password
+- Password2
+
 ## /collections/
 
 ### GET: Get all a user's collections
