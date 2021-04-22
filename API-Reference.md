@@ -1,5 +1,7 @@
 # API Reference
 
+## Current API Reference (POSTMAN)
+[Postman Link](https://documenter.getpostman.com/view/14391954/TzJveGzs)
 
 ## /login/
 
